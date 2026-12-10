@@ -150,7 +150,7 @@ haku@linux:~$ fastfetch --profile
 
   <br /><br />
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Haku47&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" width="95%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Haku47&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" width="95%" />
 </div>
 
 ---
